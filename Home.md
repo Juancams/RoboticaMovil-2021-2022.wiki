@@ -4,4 +4,5 @@ Buenas! Soy Juan Carlos Manzanares, estudiante de Ingeniería en Robótica Softw
 ## Contenidos
 * [P1: Automata en aspiradora de gama baja](https://github.com/Juancams/RoboticaMovil-2021-2022/wiki/P1:-Automata-en-aspiradora-de-gama-baja)
 * [P2: Sigue líneas visual con control PID](https://github.com/Juancams/RoboticaMovil-2021-2022/wiki/P2:-Sigue-líneas-visual-con-control-PID)
+* [P3: Navegación local esquivando obstaculos](https://github.com/Juancams/RoboticaMovil-2021-2022/wiki/P3:-Navegación-local-esquivando-obstaculos)
 
