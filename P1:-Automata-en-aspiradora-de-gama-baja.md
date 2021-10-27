@@ -13,4 +13,13 @@ Como sensores disponemos de dos: Un láser LIDAR 180º para saber la distancia c
 
 ## Software
 ### Solución con bumper
+- Esta primera solución se puede llamar choca gira ya que funciona de la siguiente manera: Avanzo hasta que uno de mis bumper ha sido presionado (choque), me retiro un poco, giro y vuelvo a avanzar.
+
+- Todo esto como ya he nombrado anteriormente funciona con una maquina de estados, específicamente de 3 estados: Avanzar, Retroceder y Girar.
+
+- Para optimizar un poco el giro dependiendo del bumper que se presione giro en una dirección o en otra, si me toca el de la derecha voy a la izquierda y si es el de la izquierda pues voy a mi derecha. Además si recibe un choque de frente escoge una dirección a la que girar al azar.
+
+- Por ultimo para evitar que se quede en un posible bucle he añadido un tiempo mínimo y máximo de alejamiento y giro y cuando tenga que hacer una de estas acciones cogerá un valor al azar dentro de ese rango. Con esto conseguimos que a veces gire mas o menos e igual con el retroceso.
+
+- Está solución es bastante optima para limpiar y mas barata en cuanto a componentes ya que es capaz de limpiar bastante pero lo malo es que va siempre chocándose con todo y en la vida real puede llegar a mover o tirar cosas.
 
