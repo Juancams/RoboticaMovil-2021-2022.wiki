@@ -62,5 +62,5 @@ Como sensores disponemos de dos: Un láser LIDAR 180º para saber la distancia c
 ## Solución Final 
 Como he dicho anteriormente, el algoritmo que he decidido utilizar es hacer que se vaya moviendo de forma aleatorio y de vez en cuando intente realizar alguna espiral. Aquí muestro una ejecución del algoritmo (no es la mejor ejecución pero no podía estar regrabando 15 minutos de vídeo todo el rato 80 veces)
 
-[![Watch the video](https://img.youtube.com/vi/T-D1KVIuvjA/maxresdefault.jpg)](https://www.youtube.com/watch?v=epXzyV1csRM)
+[![Watch the video](https://img.youtube.com/vi/epXzyV1csRM/0.jpg)](https://www.youtube.com/watch?v=epXzyV1csRM)
 
