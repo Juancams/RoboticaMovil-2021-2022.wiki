@@ -15,7 +15,7 @@ Como actuadores tendremos las ruedas del robot las cuales se podrán mover de fo
 
 Como sensores disponemos de dos: Un láser LIDAR 180º para saber la distancia con todas las paredes y muebles de la casa y los bumper que funcionaran como botones que al ser presionados nos indicaran que el robot se ha chocado con algo (central / izquierda / derecha).
 
-<div align=”center”> [![](https://github.com/Juancams/RoboticaMovil-2021-2022/blob/main/P1/Robot.png?raw=true) ]</div>
+![](https://github.com/Juancams/RoboticaMovil-2021-2022/blob/main/P1/Robot.png?raw=true)
 
 ## Software
 ### Solución con bumper
