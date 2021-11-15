@@ -1,3 +1,5 @@
+![](https://github.com/Juancams/RoboticaMovil-2021-2022/blob/main/P2/Portada.jpeg?raw=true)
+
 ## Introducción
 Nuestro objetivo con esta práctica es conseguir que un coche de Fórmula 1 recorra un circuito en el menor tiempo posible. Para ayudar a conseguirlo tenemos una línea roja desde la que el coche tiene que guiarse para intentar estar en la parte superior o cerca de la línea en todo momento. 
 
@@ -5,6 +7,8 @@ Nuestro objetivo con esta práctica es conseguir que un coche de Fórmula 1 reco
 Usaremos un sistema reactivo (bucle infinito) al que le he dado diferentes soluciones para mejorar la estabilidad y tiempos del coche.
 
 Función principal del coche: sigo la línea y si me alejo de ella intentaré corregirla volviendo a girar hacia ella.
+
+![](https://github.com/Juancams/RoboticaMovil-2021-2022/blob/main/P2/sistema.png?raw=true)
 
 ## Hardware
 Tenemos una cámara como sensor, que tenemos que usar para seguir la línea.
@@ -16,6 +20,8 @@ Aquí mostraré cómo he desarrollado el programa con diferentes soluciones.
 
 ### Open CV
 - Para empezar, uso cv2 para capturar la imagen sin procesarla, filtrarla y aplicar una máscara a la imagen. Más tarde, calculo el centro de la máscara (el centro de la línea en este caso) y usaría ese centro para hacer que el auto intente estar siempre encima o cerca de él. Aquí puede ver la imagen después de aplicar un filtro HSV.
+
+![](https://github.com/Juancams/RoboticaMovil-2021-2022/blob/main/P2/filtro.jpeg?raw=true)
 
 ### Solución usando casos
 - Esto es lo primero que se me ocurrió y lo más básico. Conociendo el centro, primero le di un pequeño rango en el que no hará nada, llamado rango 0. Si el auto pasara ese rango, lo corregiría girándolo hacia él.
