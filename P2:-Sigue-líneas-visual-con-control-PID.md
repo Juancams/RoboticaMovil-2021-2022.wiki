@@ -77,4 +77,6 @@ Aquí mostraré cómo he desarrollado el programa con diferentes soluciones.
 - La computadora que se utilizará puede ser limitante, ya que el simulador consume muchos recursos por lo que cv2 y hacer los cálculos será más lento, por lo que es muy probable que el programa falle.
 
 ## Solución Final
-- En mi caso decidí elegir un controlador PID aunque el integrador tiene un valor muy bajo ya que lo uso principalmente para recuperación y cambios bruscos. Para cambiar la velocidad estoy usando la constante Kv. Tras depurar todas las variables mi ordenador me ha permitido llegar a 34 segundos por vuelta de forma bastante estable.
+- En mi caso decidí elegir un controlador PID aunque el integrador tiene un valor muy bajo ya que lo uso principalmente para recuperación y cambios bruscos. Para cambiar la velocidad estoy usando la constante Kv.
+
+[![Watch the video](https://img.youtube.com/vi/H_VxGHyS6GI/0.jpg)](https://www.youtube.com/watch?v=H_VxGHyS6GI)
